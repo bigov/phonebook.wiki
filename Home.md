@@ -19,3 +19,15 @@
 # Установка
 
 Для установки необходимо создать базу данных *mysql* (структура в `install/phonebook.sql`), внести данные в файл `inc/config.php`, и создать два каталога с полным доступом для веб-сервера: `photos` и `templates_c`.
+
+## Конфигурация каталога веб-сервера
+
+```
+  <Directory /var/www/html/phonebook/>
+    RewriteEngine On
+    Options Indexes FollowSymLinks MultiViews
+    AllowOverride All
+    Order allow,deny
+    allow from all
+  </Directory>
+```
