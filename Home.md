@@ -27,7 +27,7 @@
   - разметить все файлы из репозитория в выделенную папку в корневом каталоге веб-сайта, и подключить базу данных sqlite3:
     ```
     cd /var/www/html/
-    git clone --single-branch --recursive https://github.com/bigov/phonebook.git
+    git clone --recursive --single-branch -b main https://github.com/bigov/phonebook.git
     cp phonebook/db/phones.sqlite.INSTALL phonebook/db/phones.sqlite
     ```
   - предоставить права записи веб-серверу на папки photos, db, templates_c.
