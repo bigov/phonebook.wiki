@@ -30,7 +30,15 @@
     git clone --recursive --single-branch -b main https://github.com/bigov/phonebook.git
     cp phonebook/db/phones.sqlite.INSTALL phonebook/db/phones.sqlite
     ```
-  - предоставить права записи веб-серверу на папки photos, db, templates_c.
+  - предоставить права записи веб-серверу на папки photos, db, templates_c:
+    ```
+    cd phonebook
+    chown -R www-data:www-data ./photos
+    chown -R www-data:www-data ./templates_c
+    chown -R www-data:www-data ./db
+    ```
+
+
 
 ## Конфигурация каталога веб-сервера
 
