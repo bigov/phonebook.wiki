@@ -24,9 +24,13 @@
 
 Для установки необходимо выполнить следующее:
 
-  - установить sqlite3, sqlite3-pcre;
+  - установить sqlite3-pcre;
   - включить Apache модуль mod_rewrite.so;
-  - включить PHP модули: php_mbstring, php_sqlite3.
+  - установить PHP модули: php_mbstring, php_sqlite3;
+  - включить в файле php.ini расширение sqlite3 и указать путь к каталогу, в котором лежит расширение pcre.so. Для Debian это:
+    ```
+    sqlite3.extension_dir = "/usr/lib/sqlite3"
+    ```
   - разметить все файлы из репозитория в выделенную папку в корневом каталоге веб-сайта, и подключить базу данных sqlite3:
     ```
     cd /var/www/html/
